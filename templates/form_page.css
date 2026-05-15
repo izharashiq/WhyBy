@@ -1,0 +1,102 @@
+header {
+    background-color:rgb(204, 184, 3);
+    color: rgb(31, 0, 108);
+    border-radius:38px;
+    width: 187px;
+    height: 60px;
+    position: relative;
+    left: 5px;
+    top: -5px;
+}
+body {
+    background-color: rgb(0, 38, 38);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:blanchedalmond;
+}
+.website_name {
+    text-align: left;
+    font-style: italic;
+    position: relative;
+    top: 3px;
+    left: 17px;
+}
+.cart_image {
+    width: 30px;
+    position: relative;
+    left: 135px;
+    top:-52px;
+}
+.tagline {
+    font-size: 15px;
+    text-align: left;
+    font-style: italic;
+    position: relative;
+    top: -70px;
+    left: 17px;
+}
+.line {
+    width: 1520px;
+    position: relative;
+    top: -50px;
+}
+.head_link {
+    text-decoration: none;
+    color: rgb(31, 0, 108);
+}
+
+/*
+ .form {
+    text-align: center;
+    margin-top: 50px;
+    border-width: 7px;
+    border-top-color: rgb(163, 221, 255);
+    border-left-color: rgb(59, 219, 255);
+    border-bottom-color: rgb(0, 33, 197);
+    border-right-color: rgb(59, 219, 255);
+    border-style: solid;
+    border-radius: 300px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+} 
+    */
+.name, .phone, .email, .city, .pincode, .landmark, .payment {
+    width: 250px;
+    height: 30px;
+    margin-bottom: 15px;
+    background-color: rgb(200, 179, 211);
+    text-align: center;
+    border-style: solid;
+    border-color: rgb(143, 205, 255);
+    border-width: 3px;
+    border-radius: 10px;
+    display: inline;
+}
+.clear_button,  .submit_button {
+    width: 70px;
+    height: 30px;
+    margin-right: 50px;
+    background-color: rgb(220, 32, 32);
+    color: white;
+    font-family: sans-serif;
+    border-radius: 7px;
+}
+.submit_button {
+    background-color: rgb(0, 186, 65);
+}
+table {
+    text-align: center;
+    position: relative;
+    left: 40%;
+    top: -100px;
+    border-width: 5px;
+    border-top-color: rgb(163, 221, 255);
+    border-left-color: rgb(59, 219, 255);
+    border-bottom-color: rgb(62, 183, 210);
+    border-right-color: rgb(47, 163, 189);
+    border-style: solid;
+    border-radius: 40px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
